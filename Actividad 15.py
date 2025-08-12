@@ -17,6 +17,7 @@ while (True):
                   return CalculoMCD(num2, residuo)
 
           print("\nCalculo de MCD")
+
           num1 = int(input("Ingrese el primer Número:  "))
           num2 = int(input("Ingrese el segundo Número:  "))
           CalculoMCD(num1, num2)
@@ -61,6 +62,13 @@ while (True):
 
         elif op == 5:
             break
-
-    except:
-        print("Ha ocurrido un error")
+        else:
+            print("\nIngrese una opcion valida")
+    except TypeError:
+        print("\nHa ingresado datos no validos (Error de formato)")
+    except ValueError:
+        print("\nEl valor ingresado no es valido ")
+    except KeyboardInterrupt:
+        print("\nHa interrumpido el programa presionado teclas")
+    except Exception as a:
+        print(f"\nHa ocurrido un error:{a}")
