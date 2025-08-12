@@ -17,9 +17,22 @@ while (True):
                   return CalculoMCD(num2, residuo)
 
           print("\nCalculo de MCD")
+          while True:
+              num1prueba = (input("Ingrese el primer Número:  "))
+              num1=int(num1prueba)
+              if num1 == num1prueba :
+                  print("Se ha guardado exitosamente")
+                  num2prueba = (input("Ingrese el segundo Número:  "))
+                  num2=int(num2prueba)
+                  if num1 == num1prueba:
+                      print("Se ha guardado exitosamente")
+                      break
+                  else:
+                      print("\nError: Ha no ha ingresado un entero")
+              else:
+                  print("\nError: Ha no ha ingresado un entero")
 
-          num1 = int(input("Ingrese el primer Número:  "))
-          num2 = int(input("Ingrese el segundo Número:  "))
+
           CalculoMCD(num1, num2)
         elif op == 2:
          def Cadena(palabra, veces):
@@ -30,7 +43,7 @@ while (True):
                 Cadena(palabra, veces - 1)
 
          Pa = input("Ingrese la palabra que quieres repetir:  ")
-         times = int(input("Ingres las veces que lo quieras repetir:  "))
+         times = int(input("Ingrese las veces que lo quieras repetir:  "))
          Cadena(Pa, times)
 
         elif op == 3:
